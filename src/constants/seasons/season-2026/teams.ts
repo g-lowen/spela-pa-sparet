@@ -18,4 +18,6 @@ export type Season2026Team =
   // Group 4
   | "Amy Deasismont & Uje Brandelius"
   | "Jakob Norrgård & Axel Åhman"
-  | "Johanna Wagrell & Johan Hurtig";
+  | "Johanna Wagrell & Johan Hurtig"
+  // Draw
+  | "Draw";

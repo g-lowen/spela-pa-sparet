@@ -58,7 +58,7 @@ export const MATCHES: Match<Season2026Team>[] = [
       "Nils Holmqvist & Karin Magnusson",
       "Malin Persson Giolito & Ola Söderholm",
     ],
-    winner: null,
+    winner: "Draw",
   },
   {
     id: "grupp-2-3",
