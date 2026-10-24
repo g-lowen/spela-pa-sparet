@@ -69,7 +69,7 @@ export const MATCHES: Match<Season2026Team>[] = [
       "Malin Persson Giolito & Ola Söderholm",
       "Isobel Hadley-Kamptz & Kalle Lind",
     ],
-    winner: null,
+    winner: "Draw",
   },
   // Group 3
   {
