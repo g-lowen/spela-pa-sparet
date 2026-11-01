@@ -81,6 +81,17 @@ export const MATCHES: Match<Season2026Team>[] = [
       "Kirsty Armstrong & Hanna Lublin Niklasson",
       "Andrew Walden & Kristoffer ”K” Svensson",
     ],
+    winner: "Kirsty Armstrong & Hanna Lublin Niklasson",
+  },
+  {
+    id: "grupp-3-3",
+    // GUESS
+    date: "13 november",
+    matchType: "group",
+    teams: [
+      "Andrew Walden & Kristoffer ”K” Svensson",
+      "Tina Thörner & Kalle Berg",
+    ],
     winner: null,
   },
   {
@@ -91,17 +102,6 @@ export const MATCHES: Match<Season2026Team>[] = [
     teams: [
       "Tina Thörner & Kalle Berg",
       "Kirsty Armstrong & Hanna Lublin Niklasson",
-    ],
-    winner: null,
-  },
-  {
-    id: "grupp-3-3",
-    // GUESS
-    date: "13 november",
-    matchType: "group",
-    teams: [
-      "Andrew Walden & Kristoffer ”K” Svensson",
-      "Tina Thörner & Kalle Berg",
     ],
     winner: null,
   },
