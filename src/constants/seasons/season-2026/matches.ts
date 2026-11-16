@@ -86,24 +86,24 @@ export const MATCHES: Match<Season2026Team>[] = [
   {
     id: "grupp-3-3",
     // GUESS
-    date: "13 november",
+    date: "6 november",
     matchType: "group",
     teams: [
       "Andrew Walden & Kristoffer ”K” Svensson",
       "Tina Thörner & Kalle Berg",
     ],
-    winner: null,
+    winner: "Andrew Walden & Kristoffer ”K” Svensson",
   },
   {
     id: "grupp-3-2",
     // GUESS
-    date: "6 november",
+    date: "13 november",
     matchType: "group",
     teams: [
       "Tina Thörner & Kalle Berg",
       "Kirsty Armstrong & Hanna Lublin Niklasson",
     ],
-    winner: null,
+    winner: "Tina Thörner & Kalle Berg",
   },
   // Group 4
   {
