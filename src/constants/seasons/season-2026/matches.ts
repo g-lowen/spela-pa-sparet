@@ -107,23 +107,23 @@ export const MATCHES: Match<Season2026Team>[] = [
   },
   // Group 4
   {
-    id: "grupp-4-1",
-    // GUESS: which two of the three open the group has not been announced.
-    date: "20 november",
-    matchType: "group",
-    teams: ["Amy Deasismont & Uje Brandelius", "Jakob Norrgård & Axel Åhman"],
-    winner: null,
-  },
-  {
     id: "grupp-4-2",
     // GUESS
-    date: "27 november",
+    date: "20 november",
     matchType: "group",
     teams: [
       "Amy Deasismont & Uje Brandelius",
       "Johanna Wagrell & Johan Hurtig",
     ],
-    winner: null,
+    winner: "Johanna Wagrell & Johan Hurtig",
+  },
+  {
+    id: "grupp-4-1",
+    // GUESS: which two of the three open the group has not been announced.
+    date: "27 november",
+    matchType: "group",
+    teams: ["Amy Deasismont & Uje Brandelius", "Jakob Norrgård & Axel Åhman"],
+    winner: "Amy Deasismont & Uje Brandelius",
   },
   {
     id: "grupp-4-3",
@@ -131,7 +131,7 @@ export const MATCHES: Match<Season2026Team>[] = [
     date: "4 december",
     matchType: "group",
     teams: ["Johanna Wagrell & Johan Hurtig", "Jakob Norrgård & Axel Åhman"],
-    winner: null,
+    winner: "Johanna Wagrell & Johan Hurtig",
   },
   // Slutspel
   {
