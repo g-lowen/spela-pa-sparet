@@ -14,7 +14,7 @@ export const CHRISTMAS_PALETTE = [
   "#C41E3A", // Christmas red
   "#0F8A5F", // Christmas green
   "#C0C0C0", // Silver
-  "#FFFFFF", // Snow white
+  "#D4AF37", // Christmas gold
   "#1E90FF", // Ice blue
   "#8B0000", // Dark red
   "#2E8B57", // Sea green
