@@ -138,8 +138,11 @@ export const MATCHES: Match<Season2026Team>[] = [
     id: "semifinal",
     date: "11/18 december",
     matchType: "semifinal",
-    teams: ["Lotta Lundgren & Erik Haag", null],
-    winner: null,
+    teams: [
+      "Lotta Lundgren & Erik Haag",
+      "Kirsty Armstrong & Hanna Lublin Niklasson",
+    ],
+    winner: "Kirsty Armstrong & Hanna Lublin Niklasson",
   },
   {
     id: "final",
