@@ -149,6 +149,6 @@ export const MATCHES: Match<Season2026Team>[] = [
     date: "25 december",
     matchType: "final",
     teams: null,
-    winner: null,
+    winner: "Lotta Lundgren & Erik Haag",
   },
 ];
